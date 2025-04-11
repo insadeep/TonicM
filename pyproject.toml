@@ -2,7 +2,11 @@
 requires = ["hatchling",
             "datetime",
             "pandas",
-            "statistics"]
+            "statistics",
+            "xlrd",
+            "scipy",
+            "matplotlib",
+            "sympy"]
 build-backend = "hatchling.build"
 
 [project]
