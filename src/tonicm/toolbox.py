@@ -3,8 +3,8 @@ Miscellaneous toolbox functions.
 
 """
 import math
-import datetime
-import plandas as pd
+import datetime as dt
+import pandas as pd
 import copy
 import statistics
 from datetime import datetime
@@ -28,17 +28,16 @@ def xldate_to_datetime(xldatetime):
     Excel stores datetime as a float, where the whole number part is the number of
     days since December 30, 1899 and the fractional part is the number of seconds
     since midnight divided by 24*60*60.
-
     """
-      tempDate = datetime.datetime(1899, 12, 30)
-      (days, portion) = math.modf(xldatetime)
+    tempDate = datetime.datetime(1899, 12, 30)
+    (days, portion) = math.modf(xldatetime)
 
-      deltaDays = datetime.timedelta(days=days)
-      #changing the variable name in the edit
-      secs = int(24 * 60 * 60 * portion)
-      detlaSeconds = datetime.timedelta(seconds=secs)
-      TheTime = (tempDate + deltaDays + detlaSeconds )
-      return (TheTime.strftime("%Y-%m-%d %H:%M:%S"))
+    deltaDays = datetime.timedelta(days=days)
+    #changing the variable name in the edit
+    secs = int(24 * 60 * 60 * portion)
+    detlaSeconds = datetime.timedelta(seconds=secs)
+    TheTime = (tempDate + deltaDays + detlaSeconds )
+    return (TheTime.strftime("%Y-%m-%d %H:%M:%S"))
 
 def FCT_REMOVE_INITIAL_LOSSES(intensity_period, date_period, initial_losses): 
     """

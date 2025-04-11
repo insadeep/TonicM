@@ -1,11 +1,15 @@
 [build-system]
-requires = ["hatchling"]
+requires = ["hatchling",
+            "datetime",
+            "pandas",
+            "statistics"]
 build-backend = "hatchling.build"
 
 [project]
 name = "tonicm"
-dynamic = ["version"]
-description = ''
+# dynamic = ["version"] <- this will be used when the versionning will be related to tagging
+version = "0.1.0"
+description = 'A Python package for TonicM!'
 readme = "README.md"
 requires-python = ">=3.8"
 license = "MIT"
@@ -31,8 +35,8 @@ Documentation = "https://github.com/Nicolas Forquet/tonicm#readme"
 Issues = "https://github.com/Nicolas Forquet/tonicm/issues"
 Source = "https://github.com/Nicolas Forquet/tonicm"
 
-[tool.hatch.version]
-path = "src/tonicm/__about__.py"
+# [tool.hatch.version]
+# path = "src/tonicm/__about__.py"
 
 [tool.hatch.envs.types]
 extra-dependencies = [
