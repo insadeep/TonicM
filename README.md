@@ -45,6 +45,7 @@ To use TonicM, please refer to the notebook provided in the `notebooks` director
 ## Citation
 
 If you use TonicM in your research, please cite the following paper:
+
 Montoya-Coronado, V. A., D. Tedoldi, H. Castebrunet, P. Molle, and G. Lipeme Kouyi. “Data-Driven Methodological Approach for Modeling Rainfall-Induced Infiltration Effects on Combined Sewer Overflow in Urban Catchments.” Journal of Hydrology 632 (March 1, 2024): 130834. https://doi.org/10.1016/j.jhydrol.2024.130834.
 
 ## Credits
