@@ -9,6 +9,7 @@
 
 - [Overview](#overview)
 - [Installation](#installation)
+- [Usage](#usage)
 - [License](#license)
 - [Citation](#citation)
 - [Credits](#credits)
@@ -31,6 +32,11 @@ cd tonicm
 ```bash
 python -m pip install -e .
 ```
+
+## Usage
+
+To use TonicM, please refer to the notebook provided in the `notebooks` directory. The notebook contains examples of how to use the package, including how to load data, run the model, and visualize the results.
+
 ## License
 
 `tonicm` is distributed under the terms of the [MIT](https://spdx.org/licenses/MIT.html) license.
